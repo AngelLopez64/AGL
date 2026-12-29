@@ -76,7 +76,6 @@ h1, h2, h3, p { margin-top: 0; }
 .intro { padding-top: 56px; }
 .intro-content { padding: 53px 0 76px; }
 .intro-content h2 { margin-bottom: 0; }
-#sobre-mi-titulo { scroll-margin-top: 112px; }
 .intro-text { max-width: 760px; padding-top: 20px; }
 .intro-text p + p { margin-top: 18px; }
 .skill-strip { min-height: 65px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 16px; color: #b8b8b8; font-family: var(--mono); font-size: 9px; letter-spacing: .06em; }
