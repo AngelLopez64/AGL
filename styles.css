@@ -37,9 +37,8 @@ h1, h2, h3, p { margin-top: 0; }
 .site-nav a:hover, .text-link:hover, .social-links a:hover { color: var(--accent); }
 .menu-toggle { display: none; }
 .header-tools { display: flex; align-items: center; }
-.icon-button { width: 46px; height: 46px; display: grid; place-items: center; padding: 0; border: 1px solid transparent; border-radius: 9px; background: transparent; color: var(--text); cursor: pointer; transition: border-color .2s, background .2s, color .2s; }
-.icon-button:hover { border-color: var(--line); background: rgba(255,255,255,.045); color: var(--accent); }
-.language-toggle { font-family: var(--mono); font-size: 14px; font-weight: 500; letter-spacing: .04em; }
+.language-toggle { width: 46px; height: 46px; display: grid; place-items: center; padding: 0; border: 1px solid transparent; border-radius: 9px; background: transparent; color: var(--text); font-family: var(--mono); font-size: 14px; font-weight: 500; letter-spacing: .04em; cursor: pointer; transition: border-color .2s, background .2s, color .2s; }
+.language-toggle:hover { border-color: var(--line); background: rgba(255,255,255,.045); color: var(--accent); }
 
 /* ===== Portada ===== */
 .hero { min-height: 660px; position: relative; display: grid; grid-template-columns: 1.03fr .97fr; align-items: center; padding-top: 30px; padding-bottom: 90px; }
@@ -52,10 +51,8 @@ h1, h2, h3, p { margin-top: 0; }
 .typing-caret { display: inline-block; width: 1px; height: .9em; margin-left: 4px; vertical-align: -.08em; background: var(--accent); animation: caret-blink .8s steps(2, start) infinite; }
 @keyframes caret-blink { to { visibility: hidden; } }
 .hero-actions { display: flex; align-items: center; gap: 28px; margin-top: 34px; }
-.button { display: inline-flex; align-items: center; gap: 25px; padding: 14px 18px; font-size: 12px; font-weight: 700; transition: transform .2s, background .2s; }
-.button:hover { transform: translateY(-2px); }
-.button-primary { color: #fff; background: var(--accent); }
-.button-primary:hover { background: #f04a57; }
+.button { display: inline-flex; align-items: center; gap: 25px; padding: 14px 18px; color: #fff; background: var(--accent); font-size: 12px; font-weight: 700; transition: transform .2s, background .2s; }
+.button:hover { transform: translateY(-2px); background: #f04a57; }
 .text-link { font-size: 12px; transition: color .2s; }
 .text-link span { margin-left: 8px; }
 .hero-meta { grid-column: 1 / -1; grid-row: 2; display: grid; grid-template-columns: max-content minmax(34px, 1fr) max-content; align-items: center; justify-self: start; gap: 16px; width: calc(75.75% + 130px); margin-top: 68px; color: #858585; font-size: 9px; }
@@ -65,12 +62,12 @@ h1, h2, h3, p { margin-top: 0; }
 .scroll-cue { position: absolute; left: 0; bottom: 33px; display: flex; align-items: center; gap: 11px; color: #808080; font-size: 8px; transition: opacity .25s ease, transform .25s ease; }
 .scroll-cue.is-hidden { opacity: 0; transform: translateY(6px); pointer-events: none; }
 .scroll-cue span { width: 28px; height: 1px; background: var(--accent); }
+.social-links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 18px; margin-top: 18px; color: var(--muted); font-size: 13px; }
 .social-links a { transition: color .2s; }
-.hero-social-links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 18px; margin-top: 18px; color: var(--muted); font-size: 13px; }
-.hero-social-links a, .hero-social-links .social-contact { display: inline-flex; align-items: center; gap: 6px; }
-.hero-social-links .social-contact { overflow-wrap: anywhere; }
-.hero-social-links svg { width: 19px; height: 19px; flex: none; fill: currentColor; }
-.hero-social-links .social-contact svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.social-links a, .social-contact { display: inline-flex; align-items: center; gap: 6px; }
+.social-links .social-contact { overflow-wrap: anywhere; }
+.social-links svg { width: 19px; height: 19px; flex: none; fill: currentColor; }
+.social-links .social-contact svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ===== Sobre mi ===== */
 .intro { padding-top: 56px; }
