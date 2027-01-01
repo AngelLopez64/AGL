@@ -142,7 +142,7 @@ const sectionObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (!entry.isIntersecting) return;
     navLinks.forEach((link) => {
-      const isActive = document.querySelector(link.hash)?.closest("section") === entry.target;
+      const isActive = link.hash === `#${entry.target.id}`;
       link.classList.toggle("is-active", isActive);
       if (isActive) link.setAttribute("aria-current", "location");
       else link.removeAttribute("aria-current");
